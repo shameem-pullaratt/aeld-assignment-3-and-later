@@ -48,9 +48,9 @@ then
 		exit 1
 	fi
 fi
-#echo "Removing the old writer utility and compiling as a native application"
-make clean
-make CROSS_COMPILE=
+# Build is handled by the separate utility setup script.
+# make clean
+# make CROSS_COMPILE=
 
 for i in $( seq 1 $NUMFILES)
 do
